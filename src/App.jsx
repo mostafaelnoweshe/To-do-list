@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Head from './components/head'
+import Head from './components/Head'
 import Form from './components/Form'
 import End from './components/End'
 import './index.css'
