@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html{
+  direction: rtl;
+}
+#elbrand{
+  font-family: 'El Messiri', sans-serif;
+  font-weight: 700;
+}
+#navlinks{
+  font-family: 'Amiri', serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+}
+body {
+  cursor: url('../assets/cursor.png'), auto;
+}
+.mahamak {
+  font-family: 'El Messiri', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.input-f {
+  font-family: 'Amiri', serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 50%;
+}
+.maaa{
+  font-family: 'El Messiri', sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #333;
+  text-align: center;
+  margin-top: 20px;
+}
+.maaa-btn {
+  font-family: 'El Messiri', sans-serif;
+  font-weight: 700;
+  
+  padding: 10px 20px;
+  background-color: #470000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
